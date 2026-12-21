@@ -5,47 +5,45 @@ hero:
   headlineMid: to
   typedWords: ["software.", "customers.", "teams.", "code.", "product.", "Stockholm."]
   lead: >-
-    Ett handplockat team av seniora ingenjörer och arkitekter. I Stockholm, sedan 2007.
-    Vi bygger plattformar, moderniserar arkitektur och tar komplexa leveranser i mål —
-    med AI som accelerator där det skapar värde.
+    Ett handplockat team av seniora ingenjörer och arkitekter, i Stockholm sedan 2007.
+    Vi bygger AI-native — från första arkitekturbeslut till agenter i produktion.
   ctaPrimary: { label: "Börja ett samtal →", href: "mailto:contactus@stockholmcode.se" }
   ctaSecondary: { label: "Se erbjudanden", to: /offering }
 
 offerings:
   eyebrow: № 02 — Vad vi gör
-  headline1: Senior kompetens.
-  headline2: Skarpa leveranser.
+  headline1: AI, engineered.
+  headline2: Build native.
   lead: >-
-    Vi bygger system, team och ledarskap — arkitektur, teknisk due diligence, fractional CTO.
-    AI-readiness är en specialism, inte allt vi gör.
-  corePracticeLabel: CORE PRACTICE
+    Tre fokuserade paket. Seniora ingenjörer som tar ägarskap för leveransen —
+    från AI-readiness till agenter i produktion.
+  corePracticeLabel: PAKET
   corePractice:
-    - num: A
-      title: Stora initiativ
+    - num: "01"
+      title: AI-Native Foundation
       body: >-
-        Dedikerade team inbäddade hos kunden med fullt ansvar för leveransen — från
-        arkitektur till produktion.
-      tags: [Dedikerat team, Outcome, Egen lead]
-    - num: B
-      title: Timkonsulting
+        Gör er ingenjörsorganisation AI-native — gemensam kontext, skyddsräcken och en
+        plattform som låter varje team bygga snabbare, med standard, utan röran.
+      tags: [CTO, Tech lead, Plattform]
+    - num: "02"
+      title: AI-Native Engineering
       body: >-
-        Seniora konsulter som förstärker befintliga team. Enskilda profiler där ni behöver
-        tyngd, i er stack.
-      tags: [Förstärkning, Senior nivå, Er stack]
-    - num: C
-      title: Rådgivning
+        Inbäddade seniora ingenjörer som bygger AI-native i ert team. Betydligt mer
+        leverans — enskilt eller som team, med skyddsräcken som håller det säkert.
+      tags: [CTO, Utvecklingschef, Inbäddad]
+    - num: "03"
+      title: Custom AI Agents
       body: >-
-        Teknisk rådgivning inom arkitektur, kodkvalitet och strategisk planering — ofta som
-        del av M&A due diligence.
-      tags: [Arkitektur, Kodkvalitet, M&A DD]
+        AI-agenter som hanterar repetitivt arbete och tillför förmågor i er produkt.
+        Kopplade till era data och system, följer era affärsregler.
+      tags: [VD, CFO, Produktchef]
   aiTrack:
-    eyebrow: Specialism · AI-readiness track
-    headline: Klarhet → Diagnos → Exekvering → Löpande
+    eyebrow: Metodik · Build Native
+    headline: Ingång → Bygge → Produktion → Löpande
     body: >-
-      Fyra fokuserade steg när AI behöver struktur — inte bara verktyg. Varje steg står på
-      egna ben; börja där ni är.
-    cta: { label: "Se ramverket →", to: /offering }
-  allCta: { label: "Alla erbjudanden i detalj →", to: /offering }
+      Varje uppdrag börjar med en tydlig ingång — en genomlysning eller ett samtal. Sedan
+      bygger vi, AI-native, med seniora ingenjörer som äger utfallet.
+    cta: { label: "Alla paket i detalj →", to: /offering }
 
 cases:
   eyebrow: № 03 — Utvalda case
