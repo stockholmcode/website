@@ -17,12 +17,10 @@ const stats = content.stats;
 // come from their own domain files.
 const off = hp.offerings;
 const cs = hp.cases;
-const ap = hp.approach;
 const tm = hp.team;
 const ca = hp.careers;
 const clients = content.clients ?? [];
 const cases = content.cases ?? [];
-const approach = content.approach ?? [];
 const testimonials = content.testimonials ?? [];
 const team = content.team ?? [];
 
@@ -71,42 +69,19 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
   </div>
 </section>
 
-{/* Offerings — core practices + AI-track teaser */}
+{/* Offerings — headline + lead + CTA */}
 <section id="offering" class="scg-hs-offerings">
   <div class="scg-hs-container">
-    <div class="scg-hs-2col">
+    <div class="scg-hs-2col scg-hs-2col--off">
       <div>
         <div class="u-eyebrow scg-hs-eyebrow">{off.eyebrow}</div>
         <h2 class="scg-hs-h2">{off.headline1}<br /><span class="scg-accent">{off.headline2}</span></h2>
       </div>
-      <p class="scg-hs-lead">{off.lead}</p>
-    </div>
-
-    <div class="scg-hs-3col">
-      {off.corePractice.map((c) => (
-        <article class="scg-hs-card">
-          <div class="scg-hs-card-top">
-            <div class="scg-hs-card-num">{c.num}</div>
-            <div class="scg-hs-card-label">{off.corePracticeLabel}</div>
-          </div>
-          <h3 class="scg-hs-card-h3">{c.title}</h3>
-          <p class="scg-hs-card-body">{c.body}</p>
-          <div class="scg-hs-tags">
-            {c.tags.map((t) => <span class="scg-hs-tag">{t}</span>)}
-          </div>
-        </article>
-      ))}
-    </div>
-
-    <div class="scg-hs-aitrack">
-      <div>
-        <div class="scg-hs-aitrack-eyebrow">{off.aiTrack.eyebrow}</div>
-        <div class="scg-hs-aitrack-h">{off.aiTrack.headline}</div>
-        <p class="scg-hs-aitrack-body">{off.aiTrack.body}</p>
+      <div class="scg-hs-off-right">
+        <p class="scg-hs-lead">{off.lead}</p>
+        <a class="scg-hs-pill scg-hs-pill--accent" href={ctaHref(off.cta)}>{off.cta.label}</a>
       </div>
-      <a class="scg-hs-pill scg-hs-pill--accent scg-hs-pill--tight" href={ctaHref(off.aiTrack.cta)}>{off.aiTrack.cta.label}</a>
     </div>
-
   </div>
 </section>
 
@@ -143,23 +118,6 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
       <div class="scg-hs-caserows-foot">
         <a class="scg-hs-pill scg-hs-pill--accent" href={link(cs.cta.to)}>{cs.cta.label}</a>
       </div>
-    </div>
-  </div>
-</section>
-
-{/* Approach — condensed row */}
-<section class="scg-hs-approach">
-  <div class="scg-hs-container scg-hs-container--tight">
-    <div class="u-eyebrow scg-hs-eyebrow scg-hs-eyebrow--center">{ap.eyebrow}</div>
-    <h2 class="scg-hs-approach-h2">{ap.headlinePre}<span class="scg-accent">{ap.headlineAccent}</span>{ap.headlinePost}</h2>
-    <div class="scg-hs-4col">
-      {approach.map((a) => (
-        <div class="scg-hs-step">
-          <div class="scg-hs-step-label">{a.step}</div>
-          <div class="scg-hs-step-title">{a.title}</div>
-          <p class="scg-hs-step-body">{a.body}</p>
-        </div>
-      ))}
     </div>
   </div>
 </section>
@@ -270,12 +228,10 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
   .scg-hs-2col--team { margin-bottom: 48px; }
   .scg-hs-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 56px; }
   .scg-hs-3col--team { gap: 28px; margin-bottom: 0; }
-  .scg-hs-4col { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
   .scg-hs-center-cta { margin-top: 32px; text-align: center; }
 
   .scg-hs-pill { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; padding: 14px 28px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; letter-spacing: .04em; display: inline-flex; align-items: center; gap: 10px; }
   .scg-hs-pill--accent { border-color: var(--accent); color: var(--accent); }
-  .scg-hs-pill--tight { padding: 14px 22px; white-space: nowrap; }
 
   /* ── Logos marquee ──────────────────────────────────────────────────── */
   .scg-hs-logos { background: var(--bg); border-bottom: 1px solid var(--line); overflow: hidden; }
@@ -291,18 +247,8 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
 
   /* ── Offerings ──────────────────────────────────────────────────────── */
   .scg-hs-offerings { background: var(--bg); }
-  .scg-hs-card { background: var(--panel); color: var(--ink); padding: 28px; border-radius: 18px; display: flex; flex-direction: column; gap: 14px; border: 1px solid var(--line); }
-  .scg-hs-card-top { display: flex; justify-content: space-between; align-items: baseline; }
-  .scg-hs-card-num { font-family: 'Amatic SC', cursive; font-weight: 700; font-size: 44px; line-height: .9; color: var(--accent); }
-  .scg-hs-card-label { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; color: var(--inkDim); letter-spacing: .08em; }
-  .scg-hs-card-h3 { font-family: 'Amatic SC', cursive; font-weight: 700; font-size: 30px; line-height: 1; margin: 0; }
-  .scg-hs-card-body { font-size: 14px; line-height: 1.55; margin: 0; flex: 1; color: var(--inkDim); }
-  .scg-hs-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .scg-hs-tag { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--inkDim); }
-  .scg-hs-aitrack { padding: 28px 32px; border-radius: 18px; border: 1px solid var(--line); background: var(--panel); display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; }
-  .scg-hs-aitrack-eyebrow { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: var(--accent); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 10px; }
-  .scg-hs-aitrack-h { font-family: 'Amatic SC', cursive; font-weight: 700; font-size: 36px; line-height: 1; color: var(--ink); margin-bottom: 14px; }
-  .scg-hs-aitrack-body { font-size: 14px; line-height: 1.55; color: var(--inkDim); margin: 0; max-width: 720px; }
+  .scg-hs-2col--off { margin-bottom: 0; align-items: start; }
+  .scg-hs-off-right { display: flex; flex-direction: column; align-items: flex-start; gap: 32px; }
 
   /* ── Cases ──────────────────────────────────────────────────────────── */
   .scg-hs-cases { background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -318,15 +264,6 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
   .scg-hs-caserow-metric-label { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: var(--inkDim); letter-spacing: .06em; margin-top: 6px; }
   .scg-hs-caserow-arrow { text-align: right; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 22px; color: var(--accent); }
   .scg-hs-caserows-foot { border-top: 1px solid var(--line); padding-top: 32px; margin-top: 8px; text-align: center; }
-
-  /* ── Approach ───────────────────────────────────────────────────────── */
-  .scg-hs-approach { background: var(--bg); }
-  .scg-hs-approach-h2 { font-family: 'Amatic SC', cursive; font-weight: 700; font-size: clamp(56px, 7vw, 96px); line-height: .95; margin: 0 0 56px; color: var(--ink); text-align: center; }
-  .scg-hs-step { border-top: 2px solid var(--line); padding-top: 16px; }
-  .scg-hs-step:first-child { border-top-color: var(--accent); }
-  .scg-hs-step-label { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: var(--accent); letter-spacing: .1em; margin-bottom: 6px; }
-  .scg-hs-step-title { font-family: 'Amatic SC', cursive; font-weight: 700; font-size: 28px; line-height: 1; color: var(--ink); margin-bottom: 8px; }
-  .scg-hs-step-body { font-size: 13px; line-height: 1.55; color: var(--inkDim); margin: 0; }
 
   /* ── Testimonial ────────────────────────────────────────────────────── */
   /* Quote glyph / blockquote / caption come from .u-quote-* (Base.astro). */
@@ -363,8 +300,6 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
     .scg-hs-container { padding-left: 20px; padding-right: 20px; }
     .scg-hs-2col { grid-template-columns: 1fr; gap: 24px; }
     .scg-hs-3col { grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .scg-hs-4col { grid-template-columns: repeat(2, 1fr); gap: 24px; }
-    .scg-hs-aitrack { grid-template-columns: 1fr; gap: 20px; }
     .scg-hs-caserow { grid-template-columns: 1fr; gap: 8px; padding: 24px 0; }
     .scg-hs-caserow-num, .scg-hs-caserow-arrow { display: none; }
     .scg-hs-caserow-metric { text-align: left; }
@@ -381,7 +316,6 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
     .scg-stats-inner { grid-template-columns: 1fr 1fr; }
 
     .scg-hs-container { padding-left: 16px; padding-right: 16px; }
-    .scg-hs-3col, .scg-hs-4col { grid-template-columns: 1fr; }
-    .scg-hs-aitrack a { white-space: normal; }
+    .scg-hs-3col { grid-template-columns: 1fr; }
   }
 </style>
