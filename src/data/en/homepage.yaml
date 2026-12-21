@@ -5,47 +5,45 @@ hero:
   headlineMid: to
   typedWords: ["software.", "customers.", "teams.", "code.", "product.", "Stockholm."]
   lead: >-
-    A handpicked team of senior engineers and architects. In Stockholm, since 2007.
-    We build platforms, modernise architecture and carry complex deliveries across the
-    line — with AI as an accelerator where it creates value.
+    A handpicked team of senior engineers and architects, in Stockholm since 2007.
+    We build AI-native — from the first architecture decision to agents in production.
   ctaPrimary: { label: "Start a conversation →", href: "mailto:contactus@stockholmcode.se" }
   ctaSecondary: { label: "See offerings", to: /offering }
 
 offerings:
   eyebrow: № 02 — What we do
-  headline1: Senior expertise.
-  headline2: Sharp deliveries.
+  headline1: AI, engineered.
+  headline2: Build native.
   lead: >-
-    We build systems, teams and leadership — architecture, technical due diligence, fractional CTO.
-    AI-readiness is a speciality, not everything we do.
-  corePracticeLabel: CORE PRACTICE
+    Three focused packages. Senior engineers who take ownership of the delivery —
+    from AI-readiness to custom agents in production.
+  corePracticeLabel: PACKAGE
   corePractice:
-    - num: A
-      title: Large initiatives
+    - num: "01"
+      title: AI-Native Foundation
       body: >-
-        Dedicated teams embedded with the client, with full ownership of the delivery — from
-        architecture to production.
-      tags: [Dedicated team, Outcome, Own lead]
-    - num: B
-      title: Hourly consulting
+        Make your engineering org AI-native — shared context, guardrails and a platform
+        that lets every team build faster, to standard, without the mess.
+      tags: [CTO, Tech lead, Platform]
+    - num: "02"
+      title: AI-Native Engineering
       body: >-
-        Senior consultants who reinforce existing teams. Individual profiles where you need
-        weight, in your stack.
-      tags: [Augmentation, Senior level, Your stack]
-    - num: C
-      title: Advisory
+        Embedded senior engineers who build AI-native in your team. Significantly more
+        delivery — individually or as a team, with the guardrails to keep it safe.
+      tags: [CTO, Dev lead, Embedded]
+    - num: "03"
+      title: Custom AI Agents
       body: >-
-        Technical advisory across architecture, code quality and strategic planning — often as
-        part of M&A due diligence.
-      tags: [Architecture, Code quality, M&A DD]
+        AI agents that handle repetitive work and add capabilities to your product.
+        Connected to your data and systems, following your business rules.
+      tags: [CEO, CFO, Product]
   aiTrack:
-    eyebrow: Speciality · AI-readiness track
-    headline: Clarity → Diagnosis → Execution → Ongoing
+    eyebrow: Methodology · Build Native
+    headline: Entry → Build → Production → Ongoing
     body: >-
-      Four focused steps for when AI needs structure — not just tools. Each step stands on
-      its own; start where you are.
-    cta: { label: "See the framework →", to: /offering }
-  allCta: { label: "All offerings in detail →", to: /offering }
+      Every engagement starts with a clear entry — a review or a conversation. Then we
+      build, AI-native, with senior engineers who own the outcome.
+    cta: { label: "Full offering detail →", to: /offering }
 
 cases:
   eyebrow: № 03 — Featured cases
