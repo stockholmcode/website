@@ -17,33 +17,7 @@ offerings:
   lead: >-
     Three focused packages. Senior engineers who take ownership of the delivery —
     from AI-readiness to custom agents in production.
-  corePracticeLabel: PACKAGE
-  corePractice:
-    - num: "01"
-      title: AI-Native Foundation
-      body: >-
-        Make your engineering org AI-native — shared context, guardrails and a platform
-        that lets every team build faster, to standard, without the mess.
-      tags: [CTO, Tech lead, Platform]
-    - num: "02"
-      title: AI-Native Engineering
-      body: >-
-        Embedded senior engineers who build AI-native in your team. Significantly more
-        delivery — individually or as a team, with the guardrails to keep it safe.
-      tags: [CTO, Dev lead, Embedded]
-    - num: "03"
-      title: Custom AI Agents
-      body: >-
-        AI agents that handle repetitive work and add capabilities to your product.
-        Connected to your data and systems, following your business rules.
-      tags: [CEO, CFO, Product]
-  aiTrack:
-    eyebrow: Methodology · Build Native
-    headline: Entry → Build → Production → Ongoing
-    body: >-
-      Every engagement starts with a clear entry — a review or a conversation. Then we
-      build, AI-native, with senior engineers who own the outcome.
-    cta: { label: "Full offering detail →", to: /offering }
+  cta: { label: "See offerings →", to: /offering }
 
 cases:
   eyebrow: № 03 — Featured cases

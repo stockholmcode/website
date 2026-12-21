@@ -17,33 +17,7 @@ offerings:
   lead: >-
     Tre fokuserade paket. Seniora ingenjörer som tar ägarskap för leveransen —
     från AI-readiness till agenter i produktion.
-  corePracticeLabel: PAKET
-  corePractice:
-    - num: "01"
-      title: AI-Native Foundation
-      body: >-
-        Gör er ingenjörsorganisation AI-native — gemensam kontext, skyddsräcken och en
-        plattform som låter varje team bygga snabbare, med standard, utan röran.
-      tags: [CTO, Tech lead, Plattform]
-    - num: "02"
-      title: AI-Native Engineering
-      body: >-
-        Inbäddade seniora ingenjörer som bygger AI-native i ert team. Betydligt mer
-        leverans — enskilt eller som team, med skyddsräcken som håller det säkert.
-      tags: [CTO, Utvecklingschef, Inbäddad]
-    - num: "03"
-      title: Custom AI Agents
-      body: >-
-        AI-agenter som hanterar repetitivt arbete och tillför förmågor i er produkt.
-        Kopplade till era data och system, följer era affärsregler.
-      tags: [VD, CFO, Produktchef]
-  aiTrack:
-    eyebrow: Metodik · Build Native
-    headline: Ingång → Bygge → Produktion → Löpande
-    body: >-
-      Varje uppdrag börjar med en tydlig ingång — en genomlysning eller ett samtal. Sedan
-      bygger vi, AI-native, med seniora ingenjörer som äger utfallet.
-    cta: { label: "Alla paket i detalj →", to: /offering }
+  cta: { label: "Se erbjudanden →", to: /offering }
 
 cases:
   eyebrow: № 03 — Utvalda case
