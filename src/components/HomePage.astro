@@ -17,12 +17,10 @@ const stats = content.stats;
 // come from their own domain files.
 const off = hp.offerings;
 const cs = hp.cases;
-const ap = hp.approach;
 const tm = hp.team;
 const ca = hp.careers;
 const clients = content.clients ?? [];
 const cases = content.cases ?? [];
-const approach = content.approach ?? [];
 const testimonials = content.testimonials ?? [];
 const team = content.team ?? [];
 
@@ -81,7 +79,7 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
       </div>
       <div class="scg-hs-off-right">
         <p class="scg-hs-lead">{off.lead}</p>
-        <a class="scg-hs-pill scg-hs-pill--accent" href={link(off.cta.to)}>{off.cta.label}</a>
+        <a class="scg-hs-pill scg-hs-pill--accent" href={ctaHref(off.cta)}>{off.cta.label}</a>
       </div>
     </div>
   </div>
@@ -230,12 +228,10 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
   .scg-hs-2col--team { margin-bottom: 48px; }
   .scg-hs-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 56px; }
   .scg-hs-3col--team { gap: 28px; margin-bottom: 0; }
-  .scg-hs-4col { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
   .scg-hs-center-cta { margin-top: 32px; text-align: center; }
 
   .scg-hs-pill { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; padding: 14px 28px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; letter-spacing: .04em; display: inline-flex; align-items: center; gap: 10px; }
   .scg-hs-pill--accent { border-color: var(--accent); color: var(--accent); }
-  .scg-hs-pill--tight { padding: 14px 22px; white-space: nowrap; }
 
   /* ── Logos marquee ──────────────────────────────────────────────────── */
   .scg-hs-logos { background: var(--bg); border-bottom: 1px solid var(--line); overflow: hidden; }
@@ -304,8 +300,6 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
     .scg-hs-container { padding-left: 20px; padding-right: 20px; }
     .scg-hs-2col { grid-template-columns: 1fr; gap: 24px; }
     .scg-hs-3col { grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .scg-hs-4col { grid-template-columns: repeat(2, 1fr); gap: 24px; }
-    .scg-hs-aitrack { grid-template-columns: 1fr; gap: 20px; }
     .scg-hs-caserow { grid-template-columns: 1fr; gap: 8px; padding: 24px 0; }
     .scg-hs-caserow-num, .scg-hs-caserow-arrow { display: none; }
     .scg-hs-caserow-metric { text-align: left; }
@@ -322,7 +316,6 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
     .scg-stats-inner { grid-template-columns: 1fr 1fr; }
 
     .scg-hs-container { padding-left: 16px; padding-right: 16px; }
-    .scg-hs-3col, .scg-hs-4col { grid-template-columns: 1fr; }
-    .scg-hs-aitrack a { white-space: normal; }
+    .scg-hs-3col { grid-template-columns: 1fr; }
   }
 </style>
