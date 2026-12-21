@@ -33,12 +33,12 @@ approach:
   headlinePost: " · Lämna över"
 
 testimonials:
-  eyebrow: № 05 — Från kunder
+  eyebrow: № 04 — Från kunder
   prev: Föregående omdöme
   next: Nästa omdöme
 
 team:
-  eyebrow: № 06 — Teamet
+  eyebrow: № 05 — Teamet
   headline: Snälla proffs.
   lead: "~20 seniora ingenjörer och arkitekter. Alla med 10+ år bakom sig. Tre av dem nedan — hela teamet på Team-sidan."
   cta: { label: "Hela teamet & bios →", to: /team }
@@ -50,3 +50,10 @@ careers:
     som bryr sig — hör av dig.
   roles: [Senior Software Engineer, Senior Architect]
   cta: { label: "Alla roller & kultur →", to: /careers }
+
+bottomCta:
+  heading: Låt oss prata.
+  body: >-
+    Mejla oss och berätta var ni står — kort, långt, eller mitt emellan. Vi svarar samma dag.
+  label: contactus@stockholmcode.se →
+  href: "mailto:contactus@stockholmcode.se"
