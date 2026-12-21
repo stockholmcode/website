@@ -33,4 +33,4 @@
     - CEO · CFO · Product
     - Defined scope
     - Handover + docs
-  when: Defined scope
+  when: Entry → Delivery

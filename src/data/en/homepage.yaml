@@ -33,12 +33,12 @@ approach:
   headlinePost: " · Hand over"
 
 testimonials:
-  eyebrow: № 05 — From clients
+  eyebrow: № 04 — From clients
   prev: Previous testimonial
   next: Next testimonial
 
 team:
-  eyebrow: № 06 — The team
+  eyebrow: № 05 — The team
   headline: Kind professionals.
   lead: "~20 senior engineers and architects. All with 10+ years behind them. Three of them below — the whole team on the Team page."
   cta: { label: "The whole team & bios →", to: /team }
@@ -50,3 +50,10 @@ careers:
     who care — get in touch.
   roles: [Senior Software Engineer, Senior Architect]
   cta: { label: "All roles & culture →", to: /careers }
+
+bottomCta:
+  heading: Let's talk.
+  body: >-
+    Drop us a line and tell us where you are — short, long, or somewhere in between. We reply the same day.
+  label: contactus@stockholmcode.se →
+  href: "mailto:contactus@stockholmcode.se"

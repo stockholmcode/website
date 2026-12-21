@@ -19,6 +19,7 @@ const off = hp.offerings;
 const cs = hp.cases;
 const tm = hp.team;
 const ca = hp.careers;
+const bottomCta = hp.bottomCta;
 const clients = content.clients ?? [];
 const cases = content.cases ?? [];
 const testimonials = content.testimonials ?? [];
@@ -177,20 +178,13 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
   </div>
 </section>
 
-{/* Careers — closing CTA */}
-<section class="scg-hs-careers">
-  <div class="scg-hs-container scg-hs-container--center">
-    <div class="scg-hs-careers-logo">
-      <img src={`${assetBase}assets/logo-dark.png`} alt="Stockholm Code Group" />
-    </div>
-    <h2 class="scg-hs-careers-h2">{ca.headline}</h2>
-    <p class="scg-hs-careers-body">{ca.body}</p>
-    <div class="scg-hs-roles">
-      {ca.roles.map((r) => (
-        <a class="scg-hs-role" href={link(ca.cta.to)}>{r} →</a>
-      ))}
-      <a class="scg-hs-role scg-hs-role--ghost" href={link(ca.cta.to)}>{ca.cta.label}</a>
-    </div>
+{/* CTA — contact */}
+<section class="u-cta">
+  <div class="u-container">
+    <img src={`${assetBase}assets/logo-dark.png`} alt="" class="u-cta-logo" />
+    <h2 class="u-cta-h2">{bottomCta.heading}</h2>
+    <p class="u-cta-body">{bottomCta.body}</p>
+    <a class="u-cta-btn" href={bottomCta.href}>{bottomCta.label}</a>
   </div>
 </section>
 
@@ -280,16 +274,6 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
   .scg-hs-team { background: var(--bg); }
   .scg-hs-team-foot { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); text-align: center; }
 
-  /* ── Careers ────────────────────────────────────────────────────────── */
-  .scg-hs-careers { background: var(--accent); }
-  .scg-hs-careers-logo { display: inline-flex; }
-  .scg-hs-careers-logo img { height: 120px; width: auto; display: block; }
-  .scg-hs-careers-h2 { font-family: 'Amatic SC', cursive; font-weight: 700; font-size: clamp(72px, 10vw, 160px); line-height: .92; margin: 24px 0 20px; color: var(--bg); }
-  .scg-hs-careers-body { font-size: 20px; line-height: 1.5; margin: 0 auto 40px; max-width: 640px; color: var(--bg); }
-  .scg-hs-roles { display: inline-flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-  .scg-hs-role { background: var(--bg); color: var(--ink); padding: 14px 22px; border-radius: 999px; text-decoration: none; font-size: 14px; font-weight: 500; }
-  .scg-hs-role--ghost { background: transparent; color: var(--bg); font-weight: 600; border: 1px solid var(--bg); }
-
   /* ── Responsive ─────────────────────────────────────────────────────── */
   @media (max-width: 960px) {
     .scg-hero-inner { padding: 64px 20px 40px; }
@@ -304,8 +288,6 @@ const heroSecondary = hero.ctaSecondary.href ?? link(hero.ctaSecondary.to ?? '/'
     .scg-hs-caserow-num, .scg-hs-caserow-arrow { display: none; }
     .scg-hs-caserow-metric { text-align: left; }
     .scg-hs-quote-glyph { font-size: 120px; }
-    .scg-hs-roles { flex-direction: column; align-items: stretch; }
-    .scg-hs-roles a { text-align: center; }
   }
   @media (max-width: 640px) {
     .scg-hero-inner { padding: 48px 20px 32px; }
